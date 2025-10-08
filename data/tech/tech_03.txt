@@ -1,0 +1,2 @@
+Title: Edge Computing and Latency
+Placing computation closer to users reduces round-trip time and makes real-time analytics feasible. Edge nodes pre-filter data streams, execute lightweight models, and forward only valuable events to the core. The architecture decreases bandwidth consumption and provides graceful degradation when the backbone is unreliable.

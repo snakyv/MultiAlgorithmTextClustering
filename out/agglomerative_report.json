@@ -1,0 +1,62 @@
+{
+  "mapping": {
+    "0": "health",
+    "1": "sport",
+    "2": "tech"
+  },
+  "classification_report": {
+    "health": {
+      "precision": 0.5714285714285714,
+      "recall": 0.8,
+      "f1-score": 0.6666666666666666,
+      "support": 5.0
+    },
+    "sport": {
+      "precision": 0.5,
+      "recall": 0.4,
+      "f1-score": 0.4444444444444444,
+      "support": 5.0
+    },
+    "tech": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "accuracy": 0.6666666666666666,
+    "macro avg": {
+      "precision": 0.6904761904761904,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 15.0
+    },
+    "weighted avg": {
+      "precision": 0.6904761904761905,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 15.0
+    }
+  },
+  "internal_scores": {
+    "silhouette": 0.10169296564937354,
+    "davies_bouldin": 2.238646520311981,
+    "calinski_harabasz": 1.6648270851444766
+  },
+  "confusion_matrix": [
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      4
+    ]
+  ]
+}

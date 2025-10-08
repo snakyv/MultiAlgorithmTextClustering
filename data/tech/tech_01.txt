@@ -1,0 +1,2 @@
+Title: Cloud-Native Microservices
+Cloud-native applications rely on container orchestration, declarative infrastructure, and automated deployments. Microservices isolate business capabilities, allowing teams to iterate independently and reduce blast radius during failures. Observability—logs, metrics, and traces—turns distributed behaviour into actionable insight. When combined with continuous delivery, cloud-native patterns shorten lead time and improve recovery by design.

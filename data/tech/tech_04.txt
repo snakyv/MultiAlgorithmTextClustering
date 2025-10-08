@@ -1,0 +1,2 @@
+Title: Secure Software Supply Chain
+Modern delivery pipelines sign artifacts, verify provenance, and pin dependencies. Software Bills of Materials enumerate components to accelerate incident response. Reproducible builds and isolated runners reduce the risk of tampering, while policy engines enforce compliance before deployment.

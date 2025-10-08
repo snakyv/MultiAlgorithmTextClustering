@@ -1,0 +1,2 @@
+Title: Vector Databases for AI Retrieval
+Vector databases store dense embeddings that represent meaning rather than exact keywords. By using approximate nearest neighbour search, systems retrieve semantically related passages at low latency. This retrieval-augmented generation pipeline grounds large language models in current, verifiable context, improving factuality without retraining huge networks.

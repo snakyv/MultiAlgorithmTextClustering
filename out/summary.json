@@ -1,0 +1,50 @@
+{
+  "kmeans": {
+    "mapping": {
+      "2": "health",
+      "1": "sport",
+      "0": "tech"
+    },
+    "internal": {
+      "silhouette": -0.014131707663350201,
+      "davies_bouldin": 2.7756626116189262,
+      "calinski_harabasz": 1.1085885220551908
+    },
+    "macro": {
+      "precision": 0.5238095238095238,
+      "recall": 0.5333333333333333,
+      "f1": 0.5185185185185185
+    },
+    "micro_f1_approx": 0.5333333333333333
+  },
+  "dbscan": {
+    "mapping": {
+      "0": "health"
+    },
+    "internal": {},
+    "macro": {
+      "precision": 0.1111111111111111,
+      "recall": 0.3333333333333333,
+      "f1": 0.16666666666666666
+    },
+    "micro_f1_approx": 0.3333333333333333
+  },
+  "agglomerative": {
+    "mapping": {
+      "0": "health",
+      "1": "sport",
+      "2": "tech"
+    },
+    "internal": {
+      "silhouette": 0.10169296564937354,
+      "davies_bouldin": 2.238646520311981,
+      "calinski_harabasz": 1.6648270851444766
+    },
+    "macro": {
+      "precision": 0.6904761904761904,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    "micro_f1_approx": 0.6666666666666666
+  }
+}

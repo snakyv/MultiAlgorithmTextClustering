@@ -1,0 +1,2 @@
+Title: Testing Strategies in Distributed Systems
+Deterministic unit tests catch logic errors, but distributed systems also require contract tests, fault injection, and chaos experiments. By simulating partial outages, developers validate timeouts, retries, and idempotency. A layered strategy turns intermittent production failures into predictable, testable scenarios.

@@ -1,0 +1,16 @@
+﻿filename,true_class,cluster,mapped_class
+health\health_01.txt,health,2,health
+health\health_02.txt,health,2,health
+health\health_03.txt,health,2,health
+health\health_04.txt,health,2,health
+health\health_05.txt,health,0,tech
+sport\sport_01.txt,sport,0,tech
+sport\sport_02.txt,sport,2,health
+sport\sport_03.txt,sport,2,health
+sport\sport_04.txt,sport,1,sport
+sport\sport_05.txt,sport,1,sport
+tech\tech_01.txt,tech,1,sport
+tech\tech_02.txt,tech,2,health
+tech\tech_03.txt,tech,1,sport
+tech\tech_04.txt,tech,0,tech
+tech\tech_05.txt,tech,0,tech
